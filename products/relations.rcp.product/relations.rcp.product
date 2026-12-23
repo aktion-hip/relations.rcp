@@ -298,6 +298,8 @@ POSSIBILITY OF SUCH DAMAGES.
    <configurations>
       <plugin id="org.apache.felix.scr" autoStart="true" startLevel="2" />
       <plugin id="org.eclipse.equinox.simpleconfigurator" autoStart="true" startLevel="1" />
+      <plugin id="org.apache.aries.spifly.dynamic.bundle" autoStart="true" startLevel="3" />
+      <plugin id="org.eclipse.parsson" autoStart="true" startLevel="3" />
       <plugin id="org.elbe.relations.biblio.dft" autoStart="false" startLevel="4" />
       <plugin id="org.elbe.relations.biblio.meta" autoStart="false" startLevel="4" />
       <plugin id="org.elbe.relations.cloud.dropbox" autoStart="false" startLevel="4" />
