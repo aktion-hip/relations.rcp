@@ -331,6 +331,7 @@ every file it received.
 
 - **WHEN** the receiving application reports that a received file does not match its announced digest
 - **THEN** the transfer is reported to the user as failed because of an integrity error and the change log is left intact
+
 ### Requirement: The connection is encrypted and the peer is authenticated
 
 Content SHALL be transferred only over a connection that is encrypted and in which the
