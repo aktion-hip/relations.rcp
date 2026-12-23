@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?pde version="3.5"?>
 
-<product name="Relations" uid="relations.rcp.product" id="org.elbe.relations.product" application="org.eclipse.e4.ui.workbench.swt.E4Application" version="2.5.2.qualifier" type="features" includeLaunchers="true" autoIncludeRequirements="true">
+<product name="Relations" uid="relations.rcp.product" id="org.elbe.relations.product" application="org.eclipse.e4.ui.workbench.swt.E4Application" version="2.5.3.qualifier" type="features" includeLaunchers="true" autoIncludeRequirements="true">
 
    <aboutInfo>
       <image path="/org.elbe.relations/icons/aboutRelations.png"/>
@@ -10,7 +10,7 @@
 
 The Relations application is a tool for knowledge management.
 
-Version: 2.5.2
+Version: 2.5.3
 
 (c) Copyright: RelationWare, B. Luthiger.
 Visit http://relations-rcp.sourceforge.net/
@@ -297,8 +297,10 @@ POSSIBILITY OF SUCH DAMAGES.
    </features>
 
    <configurations>
+      <plugin id="org.apache.aries.spifly.dynamic.bundle" autoStart="true" startLevel="3" />
       <plugin id="org.apache.felix.scr" autoStart="true" startLevel="2" />
       <plugin id="org.eclipse.equinox.simpleconfigurator" autoStart="true" startLevel="1" />
+      <plugin id="org.eclipse.parsson" autoStart="true" startLevel="3" />
       <plugin id="org.elbe.relations.biblio.dft" autoStart="false" startLevel="4" />
       <plugin id="org.elbe.relations.biblio.meta" autoStart="false" startLevel="4" />
       <plugin id="org.elbe.relations.cloud.dropbox" autoStart="false" startLevel="4" />

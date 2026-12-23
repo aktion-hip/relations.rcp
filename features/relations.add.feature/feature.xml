@@ -2,7 +2,7 @@
 <feature
       id="relations.add.feature"
       label="Additional Eclipse plug-ins for Relations"
-      version="2.5.2.qualifier"
+      version="2.5.3.qualifier"
       provider-name="Relations">
 
    <description url="http://www.example.com/description">
@@ -124,5 +124,101 @@
    <plugin
          id="org.eclipse.jetty.servlet-api"
          version="0.0.0"/>
+
+   <plugin
+         id="bcprov"
+         version="1.78.1"/>
+
+   <plugin
+         id="com.google.guava"
+         version="33.3.1.jre"/>
+
+   <plugin
+         id="com.google.guava.failureaccess"
+         version="1.0.2"/>
+
+   <plugin
+         id="com.google.protobuf"
+         version="3.25.5"/>
+
+   <plugin
+         id="io.netty.buffer"
+         version="4.2.18.Final"/>
+
+   <plugin
+         id="io.netty.codec-base"
+         version="4.2.18.Final"/>
+
+   <plugin
+         id="io.netty.codec-compression"
+         version="4.2.18.Final"/>
+
+   <plugin
+         id="io.netty.codec-http"
+         version="4.2.18.Final"/>
+
+   <plugin
+         id="io.netty.codec-protobuf"
+         version="4.2.18.Final"/>
+
+   <plugin
+         id="io.netty.common"
+         version="4.2.18.Final"/>
+
+   <plugin
+         id="io.netty.handler"
+         version="4.2.18.Final"/>
+
+   <plugin
+         id="io.netty.resolver"
+         version="4.2.18.Final"/>
+
+   <plugin
+         id="io.netty.transport"
+         version="4.2.18.Final"/>
+
+   <plugin
+         id="io.netty.transport-classes-epoll"
+         version="4.2.18.Final"/>
+
+   <plugin
+         id="io.netty.transport-native-unix-common"
+         version="4.2.18.Final"/>
+
+   <plugin
+         id="jakarta.json-api"
+         version="2.1.3"/>
+
+   <plugin
+         id="org.eclipse.parsson"
+         version="1.1.6"/>
+
+   <plugin
+         id="slf4j.api"
+         version="2.0.9"/>
+
+   <plugin
+         id="wrapped.com.github.multiformats.java-multibase"
+         version="0.0.1.v111"/>
+
+   <plugin
+         id="wrapped.org.jetbrains.kotlin.kotlin-stdlib"
+         version="1.6.21"/>
+
+   <plugin
+         id="wrapped.org.jetbrains.kotlin.kotlin-stdlib-common"
+         version="1.6.21"/>
+
+   <plugin
+         id="wrapped.org.jetbrains.kotlin.kotlin-stdlib-jdk7"
+         version="1.6.21"/>
+
+   <plugin
+         id="wrapped.org.jetbrains.kotlin.kotlin-stdlib-jdk8"
+         version="1.6.21"/>
+
+   <plugin
+         id="wrapped.tech.pegasys.noise-java"
+         version="22.1.0"/>
 
 </feature>

@@ -41,8 +41,6 @@ import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.CompletionException;
 import java.util.concurrent.atomic.AtomicReference;
 
-import org.eclipse.parsson.JsonProviderImpl;
-
 import io.libp2p.core.Stream;
 import io.libp2p.core.multistream.StrictProtocolBinding;
 import io.libp2p.protocol.ProtocolHandler;
@@ -86,10 +84,9 @@ public class ExportSender extends StrictProtocolBinding<ExportSender.Session> {
      * <code>request</code>. */
     static final int PROTOCOL_VERSION = 1;
 
-    /** Created directly rather than through <code>JsonProvider.provider()</code>: Parsson
-     * registers itself only through the OSGi ServiceLoader Mediator, so the lookup fails
-     * inside the product. Both jars are on this bundle's class path. */
-    private static final JsonProvider JSON = new JsonProviderImpl();
+    /** Looked up through the OSGi ServiceLoader Mediator (SPI Fly), which wires the
+     * <code>jakarta.json.spi.JsonProvider</code> provider to Parsson. */
+    private static final JsonProvider JSON = JsonProvider.provider();
 
     private static final String MODE_FULL = "full"; //$NON-NLS-1$
     private static final String MODE_INCREMENTAL = "incremental"; //$NON-NLS-1$

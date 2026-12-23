@@ -115,6 +115,7 @@ context: |
   * Licensing is currently inconsistent: the root LICENSE says GPLv3, source
     headers say "GPL version 2.1", and the feature and product embed GPLv2. Do
     not propagate any one of these as though it were settled.
+skillsScope: project
 
 # Per-artifact rules (optional)
 # Add custom rules for specific artifacts.
