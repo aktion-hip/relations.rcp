@@ -143,47 +143,47 @@
 
    <plugin
          id="io.netty.buffer"
-         version="4.2.10.Final"/>
+         version="4.2.18.Final"/>
 
    <plugin
          id="io.netty.codec-base"
-         version="4.2.10.Final"/>
+         version="4.2.18.Final"/>
 
    <plugin
          id="io.netty.codec-compression"
-         version="4.2.10.Final"/>
+         version="4.2.18.Final"/>
 
    <plugin
          id="io.netty.codec-http"
-         version="4.2.10.Final"/>
+         version="4.2.18.Final"/>
 
    <plugin
          id="io.netty.codec-protobuf"
-         version="4.2.10.Final"/>
+         version="4.2.18.Final"/>
 
    <plugin
          id="io.netty.common"
-         version="4.2.10.Final"/>
+         version="4.2.18.Final"/>
 
    <plugin
          id="io.netty.handler"
-         version="4.2.10.Final"/>
+         version="4.2.18.Final"/>
 
    <plugin
          id="io.netty.resolver"
-         version="4.2.10.Final"/>
+         version="4.2.18.Final"/>
 
    <plugin
          id="io.netty.transport"
-         version="4.2.10.Final"/>
+         version="4.2.18.Final"/>
 
    <plugin
          id="io.netty.transport-classes-epoll"
-         version="4.2.10.Final"/>
+         version="4.2.18.Final"/>
 
    <plugin
          id="io.netty.transport-native-unix-common"
-         version="4.2.10.Final"/>
+         version="4.2.18.Final"/>
 
    <plugin
          id="jakarta.json-api"
