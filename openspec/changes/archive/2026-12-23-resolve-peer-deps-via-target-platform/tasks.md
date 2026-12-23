@@ -42,7 +42,7 @@ repository).
   - Checked: the provider lookup resolves to Parsson and a session starts.
 - [x] 4.3 Complete a full transfer against the reference receiver and verify the receiver reports completion and the received file passes its SHA-256 digest check; verify the sender's `TransferOutcome` is `COMPLETED`
   - Checked: end-to-end transfer succeeds from the headless build.
-- [ ] 4.4 (User, in the IDE/GUI) Launch Relations from the working product, run Export to Peer with the companion app or reference receiver, and verify the transfer completes and the log contains no `BundleException` or `ServiceConfigurationError`
+- [x] 4.4 (User, in the IDE/GUI) Launch Relations from the working product, run Export to Peer with the companion app or reference receiver, and verify the transfer completes and the log contains no `BundleException` or `ServiceConfigurationError`
   - Checked: the user observes a completed transfer in the running application.
 
 ## Workflow follow-up
