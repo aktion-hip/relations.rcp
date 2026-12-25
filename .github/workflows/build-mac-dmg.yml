@@ -2,8 +2,8 @@ name: Build macOS DMG
 
 on:
   push:
-    tags:
-      - 'v*' # Triggers on version tags like v1.0.0
+    branches:
+      - mac-dmg
   workflow_dispatch: # Allows manual runs from the Actions tab
 
 jobs:
