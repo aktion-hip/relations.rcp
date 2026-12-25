@@ -1,0 +1,48 @@
+name: Build macOS DMG
+
+on:
+  push:
+    tags:
+      - 'v*' # Triggers on version tags like v1.0.0
+  workflow_dispatch: # Allows manual runs from the Actions tab
+
+jobs:
+  build-dmg:
+    # macos-13 is the Intel (x86_64) runner.
+    # Alternatively, use macos-latest (Apple Silicon) if your app/libraries support Rosetta or arm64.
+    runs-on: macos-13
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21 (x86_64)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+          architecture: 'x64'
+
+      - name: Download or locate tarball & extract
+        run: |
+          mkdir -p input_app dist
+          # Replace this line if you are downloading the tar.gz from a release/artifact URL instead:
+          # curl -L "https://example.com/myapp-macosx.cocoa.x86_64.tar.gz" -o app.tar.gz
+          tar -xzf products\relations.rcp.product\target\products\relations.rcp.product-macosx.cocoa.x86_64.tar.gz -C input_app
+
+      - name: Build DMG with jpackage
+        run: |
+          jpackage \
+            --type dmg \
+            --app-image input_app/Eclipse.app \
+            --name "RelationsRCPApp" \
+            --app-version "2.5.3" \
+            --dest dist	
+            # --icon path/to/icon.icns \
+            # --mac-package-identifier "com.example.myapp"
+
+      - name: Upload DMG artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: macOS-x86_64-DMG
+          path: dist/*.dmg
