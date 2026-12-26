@@ -33,16 +33,17 @@ jobs:
           tar -xzf "$PRODUCT_DIR/relations.rcp.product-macosx.cocoa.x86_64.tar.gz" -C input_app
           ls -l input_app
 
-      - name: Build DMG with jpackage
+      - name: Build DMG with hdiutil
         run: |
-          jpackage \
-            --type dmg \
-            --app-image input_app/Eclipse.app \
-            --name "RelationsRCPApp" \
-            --app-version "2.5.3" \
-            --dest dist	
-            # --icon path/to/icon.icns \
-            # --mac-package-identifier "com.example.myapp"
+          mkdir -p staging dist
+          mv input_app/Eclipse.app staging/RelationsRCPApp.app
+          ln -s /Applications staging/Applications
+          hdiutil create \
+            -volname "RelationsRCPApp" \
+            -srcfolder staging \
+            -ov \
+            -format UDZO \
+            dist/RelationsRCPApp-2.5.3-x86_64.dmg
 
       - name: Upload DMG artifact
         uses: actions/upload-artifact@v4
