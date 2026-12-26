@@ -8,8 +8,6 @@ on:
 
 jobs:
   build-dmg:
-    # macos-13 is the Intel (x86_64) runner.
-    # Alternatively, use macos-latest (Apple Silicon) if your app/libraries support Rosetta or arm64.
     runs-on: macos-26
 
     steps:
@@ -22,13 +20,18 @@ jobs:
           distribution: 'temurin'
           java-version: '21'
           architecture: 'x64'
+          cache: 'maven'
 
-      - name: Download or locate tarball & extract
+      - name: Build with Maven
+        run: mvn -B clean verify
+
+      - name: Extract product tarball
         run: |
+          PRODUCT_DIR=products/relations.rcp.product/target/products
+          ls -l "$PRODUCT_DIR"
           mkdir -p input_app dist
-          # Replace this line if you are downloading the tar.gz from a release/artifact URL instead:
-          # curl -L "https://example.com/myapp-macosx.cocoa.x86_64.tar.gz" -o app.tar.gz
-          tar -xzf products/relations.rcp.product/target/products/relations.rcp.product-macosx.cocoa.x86_64.tar.gz -C input_app
+          tar -xzf "$PRODUCT_DIR/relations.rcp.product-macosx.cocoa.x86_64.tar.gz" -C input_app
+          ls -l input_app
 
       - name: Build DMG with jpackage
         run: |
