@@ -28,7 +28,7 @@ jobs:
           mkdir -p input_app dist
           # Replace this line if you are downloading the tar.gz from a release/artifact URL instead:
           # curl -L "https://example.com/myapp-macosx.cocoa.x86_64.tar.gz" -o app.tar.gz
-          tar -xzf products\relations.rcp.product\target\products\relations.rcp.product-macosx.cocoa.x86_64.tar.gz -C input_app
+          tar -xzf products/relations.rcp.product/target/products/relations.rcp.product-macosx.cocoa.x86_64.tar.gz -C input_app
 
       - name: Build DMG with jpackage
         run: |
