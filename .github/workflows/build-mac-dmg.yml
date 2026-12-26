@@ -10,7 +10,7 @@ jobs:
   build-dmg:
     # macos-13 is the Intel (x86_64) runner.
     # Alternatively, use macos-latest (Apple Silicon) if your app/libraries support Rosetta or arm64.
-    runs-on: macos-13
+    runs-on: macos-26
 
     steps:
       - name: Checkout repository
